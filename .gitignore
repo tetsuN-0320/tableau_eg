@@ -1,0 +1,6 @@
+venv/
+datalake/
+warehouse/
+tableau_data/
+__pycache__/
+*.twbr

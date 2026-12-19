@@ -1,0 +1,4 @@
+status_code,status_name,is_valid_sale,is_cancelled,is_returned
+50,出荷完了,true,false,false
+90,キャンセル,false,true,false
+95,返品,false,false,true

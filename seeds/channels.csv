@@ -1,0 +1,5 @@
+channel_code,channel_name,fee_rate,sort_order
+rakuten,楽天市場,0.10,1
+amazon,Amazon,0.15,2
+yahoo,Yahoo!ショッピング,0.08,3
+own,自社EC,0.035,4
