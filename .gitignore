@@ -4,3 +4,4 @@ warehouse/
 tableau_data/
 __pycache__/
 *.twbr
+.DS_Store
